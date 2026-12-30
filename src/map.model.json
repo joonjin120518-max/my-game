@@ -1,0 +1,6215 @@
+{
+ "className": "Folder",
+ "children": [
+  {
+   "name": "Spawn",
+   "className": "SpawnLocation",
+   "properties": {
+    "Size": [
+     12,
+     1,
+     12
+    ],
+    "CFrame": [
+     0,
+     0.5,
+     78,
+     1.0,
+     0,
+     0.0,
+     0,
+     1,
+     0,
+     -0.0,
+     0,
+     1.0
+    ],
+    "Color": [
+     0.9412,
+     0.9412,
+     0.9412
+    ],
+    "Material": "SmoothPlastic",
+    "Anchored": true,
+    "TopSurface": "Smooth",
+    "BottomSurface": "Smooth",
+    "Neutral": true,
+    "Duration": 0
+   }
+  },
+  {
+   "name": "Ground",
+   "className": "Folder",
+   "children": [
+    {
+     "name": "Ground1",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       200,
+       4,
+       200
+      ],
+      "CFrame": [
+       0,
+       -2,
+       0,
+       1.0,
+       0,
+       0.0,
+       0,
+       1,
+       0,
+       -0.0,
+       0,
+       1.0
+      ],
+      "Color": [
+       0.4118,
+       0.6863,
+       0.3137
+      ],
+      "Material": "Grass",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Ground2",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       200,
+       4,
+       200
+      ],
+      "CFrame": [
+       0,
+       -2,
+       -200,
+       1.0,
+       0,
+       0.0,
+       0,
+       1,
+       0,
+       -0.0,
+       0,
+       1.0
+      ],
+      "Color": [
+       0.1961,
+       0.451,
+       0.2353
+      ],
+      "Material": "Grass",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Ground3",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       200,
+       4,
+       200
+      ],
+      "CFrame": [
+       0,
+       -2,
+       -400,
+       1.0,
+       0,
+       0.0,
+       0,
+       1,
+       0,
+       -0.0,
+       0,
+       1.0
+      ],
+      "Color": [
+       0.2941,
+       0.2353,
+       0.2353
+      ],
+      "Material": "Basalt",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    }
+   ]
+  },
+  {
+   "name": "Walls",
+   "className": "Folder",
+   "children": [
+    {
+     "name": "Wall",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       6,
+       26,
+       200
+      ],
+      "CFrame": [
+       -103,
+       11,
+       0,
+       1.0,
+       0,
+       0.0,
+       0,
+       1,
+       0,
+       -0.0,
+       0,
+       1.0
+      ],
+      "Color": [
+       0.4706,
+       0.5098,
+       0.4314
+      ],
+      "Material": "Rock",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Wall",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       6,
+       26,
+       200
+      ],
+      "CFrame": [
+       103,
+       11,
+       0,
+       1.0,
+       0,
+       0.0,
+       0,
+       1,
+       0,
+       -0.0,
+       0,
+       1.0
+      ],
+      "Color": [
+       0.4706,
+       0.5098,
+       0.4314
+      ],
+      "Material": "Rock",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Wall",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       6,
+       26,
+       200
+      ],
+      "CFrame": [
+       -103,
+       11,
+       -200,
+       1.0,
+       0,
+       0.0,
+       0,
+       1,
+       0,
+       -0.0,
+       0,
+       1.0
+      ],
+      "Color": [
+       0.2941,
+       0.3725,
+       0.2745
+      ],
+      "Material": "Rock",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Wall",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       6,
+       26,
+       200
+      ],
+      "CFrame": [
+       103,
+       11,
+       -200,
+       1.0,
+       0,
+       0.0,
+       0,
+       1,
+       0,
+       -0.0,
+       0,
+       1.0
+      ],
+      "Color": [
+       0.2941,
+       0.3725,
+       0.2745
+      ],
+      "Material": "Rock",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Wall",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       6,
+       26,
+       200
+      ],
+      "CFrame": [
+       -103,
+       11,
+       -400,
+       1.0,
+       0,
+       0.0,
+       0,
+       1,
+       0,
+       -0.0,
+       0,
+       1.0
+      ],
+      "Color": [
+       0.2353,
+       0.1765,
+       0.1765
+      ],
+      "Material": "Rock",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Wall",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       6,
+       26,
+       200
+      ],
+      "CFrame": [
+       103,
+       11,
+       -400,
+       1.0,
+       0,
+       0.0,
+       0,
+       1,
+       0,
+       -0.0,
+       0,
+       1.0
+      ],
+      "Color": [
+       0.2353,
+       0.1765,
+       0.1765
+      ],
+      "Material": "Rock",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Wall",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       212,
+       26,
+       6
+      ],
+      "CFrame": [
+       0,
+       11,
+       103,
+       1.0,
+       0,
+       0.0,
+       0,
+       1,
+       0,
+       -0.0,
+       0,
+       1.0
+      ],
+      "Color": [
+       0.4706,
+       0.5098,
+       0.4314
+      ],
+      "Material": "Rock",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Wall",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       212,
+       26,
+       6
+      ],
+      "CFrame": [
+       0,
+       11,
+       -503,
+       1.0,
+       0,
+       0.0,
+       0,
+       1,
+       0,
+       -0.0,
+       0,
+       1.0
+      ],
+      "Color": [
+       0.2353,
+       0.1765,
+       0.1765
+      ],
+      "Material": "Rock",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Wall",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       85,
+       26,
+       6
+      ],
+      "CFrame": [
+       -57.5,
+       11,
+       -100,
+       1.0,
+       0,
+       0.0,
+       0,
+       1,
+       0,
+       -0.0,
+       0,
+       1.0
+      ],
+      "Color": [
+       0.2941,
+       0.3725,
+       0.2745
+      ],
+      "Material": "Rock",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Wall",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       85,
+       26,
+       6
+      ],
+      "CFrame": [
+       57.5,
+       11,
+       -100,
+       1.0,
+       0,
+       0.0,
+       0,
+       1,
+       0,
+       -0.0,
+       0,
+       1.0
+      ],
+      "Color": [
+       0.2941,
+       0.3725,
+       0.2745
+      ],
+      "Material": "Rock",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "GateTop",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       30,
+       2,
+       6
+      ],
+      "CFrame": [
+       0,
+       23,
+       -100,
+       1.0,
+       0,
+       0.0,
+       0,
+       1,
+       0,
+       -0.0,
+       0,
+       1.0
+      ],
+      "Color": [
+       0.2941,
+       0.3725,
+       0.2745
+      ],
+      "Material": "Rock",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Wall",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       85,
+       26,
+       6
+      ],
+      "CFrame": [
+       -57.5,
+       11,
+       -300,
+       1.0,
+       0,
+       0.0,
+       0,
+       1,
+       0,
+       -0.0,
+       0,
+       1.0
+      ],
+      "Color": [
+       0.2353,
+       0.1765,
+       0.1765
+      ],
+      "Material": "Rock",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Wall",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       85,
+       26,
+       6
+      ],
+      "CFrame": [
+       57.5,
+       11,
+       -300,
+       1.0,
+       0,
+       0.0,
+       0,
+       1,
+       0,
+       -0.0,
+       0,
+       1.0
+      ],
+      "Color": [
+       0.2353,
+       0.1765,
+       0.1765
+      ],
+      "Material": "Rock",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "GateTop",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       30,
+       2,
+       6
+      ],
+      "CFrame": [
+       0,
+       23,
+       -300,
+       1.0,
+       0,
+       0.0,
+       0,
+       1,
+       0,
+       -0.0,
+       0,
+       1.0
+      ],
+      "Color": [
+       0.2353,
+       0.1765,
+       0.1765
+      ],
+      "Material": "Rock",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    }
+   ]
+  },
+  {
+   "name": "Decor",
+   "className": "Folder",
+   "children": [
+    {
+     "name": "Trunk",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       2,
+       11.6,
+       2
+      ],
+      "CFrame": [
+       -81.1813,
+       5.8019,
+       -90.7932,
+       1.0,
+       0,
+       0.0,
+       0,
+       1,
+       0,
+       -0.0,
+       0,
+       1.0
+      ],
+      "Color": [
+       0.4314,
+       0.3137,
+       0.2157
+      ],
+      "Material": "Wood",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Leaves",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       10,
+       3,
+       10
+      ],
+      "CFrame": [
+       -81.1813,
+       11.6037,
+       -90.7932,
+       0.9935,
+       0,
+       0.1135,
+       0,
+       1,
+       0,
+       -0.1135,
+       0,
+       0.9935
+      ],
+      "Color": [
+       0.3137,
+       0.6275,
+       0.2745
+      ],
+      "Material": "Grass",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Leaves",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       7,
+       3,
+       7
+      ],
+      "CFrame": [
+       -81.1813,
+       14.2037,
+       -90.7932,
+       0.6662,
+       0,
+       0.7458,
+       0,
+       1,
+       0,
+       -0.7458,
+       0,
+       0.6662
+      ],
+      "Color": [
+       0.3137,
+       0.6275,
+       0.2745
+      ],
+      "Material": "Grass",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Leaves",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       4,
+       3,
+       4
+      ],
+      "CFrame": [
+       -81.1813,
+       16.8037,
+       -90.7932,
+       0.8395,
+       0,
+       0.5434,
+       0,
+       1,
+       0,
+       -0.5434,
+       0,
+       0.8395
+      ],
+      "Color": [
+       0.3137,
+       0.6275,
+       0.2745
+      ],
+      "Material": "Grass",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Trunk",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       2,
+       9.15,
+       2
+      ],
+      "CFrame": [
+       -76.928,
+       4.575,
+       -65.9405,
+       1.0,
+       0,
+       0.0,
+       0,
+       1,
+       0,
+       -0.0,
+       0,
+       1.0
+      ],
+      "Color": [
+       0.4314,
+       0.3137,
+       0.2157
+      ],
+      "Material": "Wood",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Leaves",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       10,
+       3,
+       10
+      ],
+      "CFrame": [
+       -76.928,
+       9.15,
+       -65.9405,
+       0.7768,
+       0,
+       0.6297,
+       0,
+       1,
+       0,
+       -0.6297,
+       0,
+       0.7768
+      ],
+      "Color": [
+       0.3137,
+       0.6275,
+       0.2745
+      ],
+      "Material": "Grass",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Leaves",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       7,
+       3,
+       7
+      ],
+      "CFrame": [
+       -76.928,
+       11.75,
+       -65.9405,
+       0.994,
+       0,
+       0.1095,
+       0,
+       1,
+       0,
+       -0.1095,
+       0,
+       0.994
+      ],
+      "Color": [
+       0.3137,
+       0.6275,
+       0.2745
+      ],
+      "Material": "Grass",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Leaves",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       4,
+       3,
+       4
+      ],
+      "CFrame": [
+       -76.928,
+       14.35,
+       -65.9405,
+       0.9899,
+       0,
+       0.142,
+       0,
+       1,
+       0,
+       -0.142,
+       0,
+       0.9899
+      ],
+      "Color": [
+       0.3137,
+       0.6275,
+       0.2745
+      ],
+      "Material": "Grass",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Rock",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       4.62,
+       3.7,
+       5.08
+      ],
+      "CFrame": [
+       -82.7923,
+       1.3857,
+       -41.3852,
+       0.9391,
+       0,
+       0.3435,
+       0,
+       1,
+       0,
+       -0.3435,
+       0,
+       0.9391
+      ],
+      "Color": [
+       0.4706,
+       0.5098,
+       0.4314
+      ],
+      "Material": "Slate",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Trunk",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       2,
+       11.31,
+       2
+      ],
+      "CFrame": [
+       -86.0389,
+       5.6542,
+       -18.4183,
+       1.0,
+       0,
+       0.0,
+       0,
+       1,
+       0,
+       -0.0,
+       0,
+       1.0
+      ],
+      "Color": [
+       0.4314,
+       0.3137,
+       0.2157
+      ],
+      "Material": "Wood",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Leaves",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       10,
+       3,
+       10
+      ],
+      "CFrame": [
+       -86.0389,
+       11.3084,
+       -18.4183,
+       0.8121,
+       0,
+       0.5836,
+       0,
+       1,
+       0,
+       -0.5836,
+       0,
+       0.8121
+      ],
+      "Color": [
+       0.3137,
+       0.6275,
+       0.2745
+      ],
+      "Material": "Grass",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Leaves",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       7,
+       3,
+       7
+      ],
+      "CFrame": [
+       -86.0389,
+       13.9084,
+       -18.4183,
+       0.0373,
+       0,
+       0.9993,
+       0,
+       1,
+       0,
+       -0.9993,
+       0,
+       0.0373
+      ],
+      "Color": [
+       0.3137,
+       0.6275,
+       0.2745
+      ],
+      "Material": "Grass",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Leaves",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       4,
+       3,
+       4
+      ],
+      "CFrame": [
+       -86.0389,
+       16.5084,
+       -18.4183,
+       0.9973,
+       0,
+       0.0731,
+       0,
+       1,
+       0,
+       -0.0731,
+       0,
+       0.9973
+      ],
+      "Color": [
+       0.3137,
+       0.6275,
+       0.2745
+      ],
+      "Material": "Grass",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Trunk",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       2,
+       9.58,
+       2
+      ],
+      "CFrame": [
+       -89.7355,
+       4.7885,
+       -1.6831,
+       1.0,
+       0,
+       0.0,
+       0,
+       1,
+       0,
+       -0.0,
+       0,
+       1.0
+      ],
+      "Color": [
+       0.4314,
+       0.3137,
+       0.2157
+      ],
+      "Material": "Wood",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Leaves",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       10,
+       3,
+       10
+      ],
+      "CFrame": [
+       -89.7355,
+       9.577,
+       -1.6831,
+       0.9829,
+       0,
+       0.184,
+       0,
+       1,
+       0,
+       -0.184,
+       0,
+       0.9829
+      ],
+      "Color": [
+       0.3137,
+       0.6275,
+       0.2745
+      ],
+      "Material": "Grass",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Leaves",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       7,
+       3,
+       7
+      ],
+      "CFrame": [
+       -89.7355,
+       12.177,
+       -1.6831,
+       0.8849,
+       0,
+       0.4658,
+       0,
+       1,
+       0,
+       -0.4658,
+       0,
+       0.8849
+      ],
+      "Color": [
+       0.3137,
+       0.6275,
+       0.2745
+      ],
+      "Material": "Grass",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Leaves",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       4,
+       3,
+       4
+      ],
+      "CFrame": [
+       -89.7355,
+       14.777,
+       -1.6831,
+       0.2848,
+       0,
+       0.9586,
+       0,
+       1,
+       0,
+       -0.9586,
+       0,
+       0.2848
+      ],
+      "Color": [
+       0.3137,
+       0.6275,
+       0.2745
+      ],
+      "Material": "Grass",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Rock",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       7.19,
+       5.76,
+       7.91
+      ],
+      "CFrame": [
+       -78.8916,
+       2.1584,
+       22.6528,
+       0.8337,
+       0,
+       0.5522,
+       0,
+       1,
+       0,
+       -0.5522,
+       0,
+       0.8337
+      ],
+      "Color": [
+       0.4706,
+       0.5098,
+       0.4314
+      ],
+      "Material": "Slate",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Trunk",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       2,
+       9.24,
+       2
+      ],
+      "CFrame": [
+       -84.7639,
+       4.6192,
+       40.5023,
+       1.0,
+       0,
+       0.0,
+       0,
+       1,
+       0,
+       -0.0,
+       0,
+       1.0
+      ],
+      "Color": [
+       0.4314,
+       0.3137,
+       0.2157
+      ],
+      "Material": "Wood",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Leaves",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       10,
+       3,
+       10
+      ],
+      "CFrame": [
+       -84.7639,
+       9.2384,
+       40.5023,
+       0.9481,
+       0,
+       0.3179,
+       0,
+       1,
+       0,
+       -0.3179,
+       0,
+       0.9481
+      ],
+      "Color": [
+       0.3137,
+       0.6275,
+       0.2745
+      ],
+      "Material": "Grass",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Leaves",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       7,
+       3,
+       7
+      ],
+      "CFrame": [
+       -84.7639,
+       11.8384,
+       40.5023,
+       0.4812,
+       0,
+       0.8766,
+       0,
+       1,
+       0,
+       -0.8766,
+       0,
+       0.4812
+      ],
+      "Color": [
+       0.3137,
+       0.6275,
+       0.2745
+      ],
+      "Material": "Grass",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Leaves",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       4,
+       3,
+       4
+      ],
+      "CFrame": [
+       -84.7639,
+       14.4384,
+       40.5023,
+       0.7828,
+       0,
+       0.6223,
+       0,
+       1,
+       0,
+       -0.6223,
+       0,
+       0.7828
+      ],
+      "Color": [
+       0.3137,
+       0.6275,
+       0.2745
+      ],
+      "Material": "Grass",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Trunk",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       2,
+       10.81,
+       2
+      ],
+      "CFrame": [
+       -81.0264,
+       5.4064,
+       66.6845,
+       1.0,
+       0,
+       0.0,
+       0,
+       1,
+       0,
+       -0.0,
+       0,
+       1.0
+      ],
+      "Color": [
+       0.4314,
+       0.3137,
+       0.2157
+      ],
+      "Material": "Wood",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Leaves",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       10,
+       3,
+       10
+      ],
+      "CFrame": [
+       -81.0264,
+       10.8127,
+       66.6845,
+       0.8912,
+       0,
+       0.4537,
+       0,
+       1,
+       0,
+       -0.4537,
+       0,
+       0.8912
+      ],
+      "Color": [
+       0.3137,
+       0.6275,
+       0.2745
+      ],
+      "Material": "Grass",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Leaves",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       7,
+       3,
+       7
+      ],
+      "CFrame": [
+       -81.0264,
+       13.4127,
+       66.6845,
+       0.3174,
+       0,
+       0.9483,
+       0,
+       1,
+       0,
+       -0.9483,
+       0,
+       0.3174
+      ],
+      "Color": [
+       0.3137,
+       0.6275,
+       0.2745
+      ],
+      "Material": "Grass",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Leaves",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       4,
+       3,
+       4
+      ],
+      "CFrame": [
+       -81.0264,
+       16.0127,
+       66.6845,
+       0.4554,
+       0,
+       0.8903,
+       0,
+       1,
+       0,
+       -0.8903,
+       0,
+       0.4554
+      ],
+      "Color": [
+       0.3137,
+       0.6275,
+       0.2745
+      ],
+      "Material": "Grass",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Rock",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       6.63,
+       5.3,
+       7.29
+      ],
+      "CFrame": [
+       -79.9055,
+       1.9878,
+       88.5954,
+       0.1949,
+       0,
+       0.9808,
+       0,
+       1,
+       0,
+       -0.9808,
+       0,
+       0.1949
+      ],
+      "Color": [
+       0.4706,
+       0.5098,
+       0.4314
+      ],
+      "Material": "Slate",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Trunk",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       2,
+       12.92,
+       2
+      ],
+      "CFrame": [
+       87.6711,
+       6.4603,
+       -89.6965,
+       1.0,
+       0,
+       0.0,
+       0,
+       1,
+       0,
+       -0.0,
+       0,
+       1.0
+      ],
+      "Color": [
+       0.4314,
+       0.3137,
+       0.2157
+      ],
+      "Material": "Wood",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Leaves",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       10,
+       3,
+       10
+      ],
+      "CFrame": [
+       87.6711,
+       12.9207,
+       -89.6965,
+       0.9829,
+       0,
+       0.1844,
+       0,
+       1,
+       0,
+       -0.1844,
+       0,
+       0.9829
+      ],
+      "Color": [
+       0.3137,
+       0.6275,
+       0.2745
+      ],
+      "Material": "Grass",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Leaves",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       7,
+       3,
+       7
+      ],
+      "CFrame": [
+       87.6711,
+       15.5207,
+       -89.6965,
+       0.792,
+       0,
+       0.6106,
+       0,
+       1,
+       0,
+       -0.6106,
+       0,
+       0.792
+      ],
+      "Color": [
+       0.3137,
+       0.6275,
+       0.2745
+      ],
+      "Material": "Grass",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Leaves",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       4,
+       3,
+       4
+      ],
+      "CFrame": [
+       87.6711,
+       18.1207,
+       -89.6965,
+       0.3723,
+       0,
+       0.9281,
+       0,
+       1,
+       0,
+       -0.9281,
+       0,
+       0.3723
+      ],
+      "Color": [
+       0.3137,
+       0.6275,
+       0.2745
+      ],
+      "Material": "Grass",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Trunk",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       2,
+       9.16,
+       2
+      ],
+      "CFrame": [
+       78.4318,
+       4.5784,
+       -66.0883,
+       1.0,
+       0,
+       0.0,
+       0,
+       1,
+       0,
+       -0.0,
+       0,
+       1.0
+      ],
+      "Color": [
+       0.4314,
+       0.3137,
+       0.2157
+      ],
+      "Material": "Wood",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Leaves",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       10,
+       3,
+       10
+      ],
+      "CFrame": [
+       78.4318,
+       9.1568,
+       -66.0883,
+       0.4979,
+       0,
+       0.8672,
+       0,
+       1,
+       0,
+       -0.8672,
+       0,
+       0.4979
+      ],
+      "Color": [
+       0.3137,
+       0.6275,
+       0.2745
+      ],
+      "Material": "Grass",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Leaves",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       7,
+       3,
+       7
+      ],
+      "CFrame": [
+       78.4318,
+       11.7568,
+       -66.0883,
+       0.3614,
+       0,
+       0.9324,
+       0,
+       1,
+       0,
+       -0.9324,
+       0,
+       0.3614
+      ],
+      "Color": [
+       0.3137,
+       0.6275,
+       0.2745
+      ],
+      "Material": "Grass",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Leaves",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       4,
+       3,
+       4
+      ],
+      "CFrame": [
+       78.4318,
+       14.3568,
+       -66.0883,
+       0.6215,
+       0,
+       0.7834,
+       0,
+       1,
+       0,
+       -0.7834,
+       0,
+       0.6215
+      ],
+      "Color": [
+       0.3137,
+       0.6275,
+       0.2745
+      ],
+      "Material": "Grass",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Rock",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       7.48,
+       5.98,
+       8.22
+      ],
+      "CFrame": [
+       90.0076,
+       2.2429,
+       -45.49,
+       0.5949,
+       0,
+       0.8038,
+       0,
+       1,
+       0,
+       -0.8038,
+       0,
+       0.5949
+      ],
+      "Color": [
+       0.4706,
+       0.5098,
+       0.4314
+      ],
+      "Material": "Slate",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Trunk",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       2,
+       12.36,
+       2
+      ],
+      "CFrame": [
+       85.2783,
+       6.1799,
+       -22.3504,
+       1.0,
+       0,
+       0.0,
+       0,
+       1,
+       0,
+       -0.0,
+       0,
+       1.0
+      ],
+      "Color": [
+       0.4314,
+       0.3137,
+       0.2157
+      ],
+      "Material": "Wood",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Leaves",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       10,
+       3,
+       10
+      ],
+      "CFrame": [
+       85.2783,
+       12.3599,
+       -22.3504,
+       0.0868,
+       0,
+       0.9962,
+       0,
+       1,
+       0,
+       -0.9962,
+       0,
+       0.0868
+      ],
+      "Color": [
+       0.3137,
+       0.6275,
+       0.2745
+      ],
+      "Material": "Grass",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Leaves",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       7,
+       3,
+       7
+      ],
+      "CFrame": [
+       85.2783,
+       14.9599,
+       -22.3504,
+       0.7353,
+       0,
+       0.6778,
+       0,
+       1,
+       0,
+       -0.6778,
+       0,
+       0.7353
+      ],
+      "Color": [
+       0.3137,
+       0.6275,
+       0.2745
+      ],
+      "Material": "Grass",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Leaves",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       4,
+       3,
+       4
+      ],
+      "CFrame": [
+       85.2783,
+       17.5599,
+       -22.3504,
+       0.5034,
+       0,
+       0.864,
+       0,
+       1,
+       0,
+       -0.864,
+       0,
+       0.5034
+      ],
+      "Color": [
+       0.3137,
+       0.6275,
+       0.2745
+      ],
+      "Material": "Grass",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Trunk",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       2,
+       11.59,
+       2
+      ],
+      "CFrame": [
+       76.9707,
+       5.7943,
+       1.6119,
+       1.0,
+       0,
+       0.0,
+       0,
+       1,
+       0,
+       -0.0,
+       0,
+       1.0
+      ],
+      "Color": [
+       0.4314,
+       0.3137,
+       0.2157
+      ],
+      "Material": "Wood",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Leaves",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       10,
+       3,
+       10
+      ],
+      "CFrame": [
+       76.9707,
+       11.5885,
+       1.6119,
+       0.0108,
+       0,
+       0.9999,
+       0,
+       1,
+       0,
+       -0.9999,
+       0,
+       0.0108
+      ],
+      "Color": [
+       0.3137,
+       0.6275,
+       0.2745
+      ],
+      "Material": "Grass",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Leaves",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       7,
+       3,
+       7
+      ],
+      "CFrame": [
+       76.9707,
+       14.1885,
+       1.6119,
+       0.2761,
+       0,
+       0.9611,
+       0,
+       1,
+       0,
+       -0.9611,
+       0,
+       0.2761
+      ],
+      "Color": [
+       0.3137,
+       0.6275,
+       0.2745
+      ],
+      "Material": "Grass",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Leaves",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       4,
+       3,
+       4
+      ],
+      "CFrame": [
+       76.9707,
+       16.7885,
+       1.6119,
+       0.9017,
+       0,
+       0.4323,
+       0,
+       1,
+       0,
+       -0.4323,
+       0,
+       0.9017
+      ],
+      "Color": [
+       0.3137,
+       0.6275,
+       0.2745
+      ],
+      "Material": "Grass",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Rock",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       4.11,
+       3.29,
+       4.52
+      ],
+      "CFrame": [
+       82.1727,
+       1.2338,
+       23.3492,
+       0.7483,
+       0,
+       0.6633,
+       0,
+       1,
+       0,
+       -0.6633,
+       0,
+       0.7483
+      ],
+      "Color": [
+       0.4706,
+       0.5098,
+       0.4314
+      ],
+      "Material": "Slate",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Trunk",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       2,
+       9.24,
+       2
+      ],
+      "CFrame": [
+       78.6888,
+       4.6179,
+       40.9368,
+       1.0,
+       0,
+       0.0,
+       0,
+       1,
+       0,
+       -0.0,
+       0,
+       1.0
+      ],
+      "Color": [
+       0.4314,
+       0.3137,
+       0.2157
+      ],
+      "Material": "Wood",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Leaves",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       10,
+       3,
+       10
+      ],
+      "CFrame": [
+       78.6888,
+       9.2358,
+       40.9368,
+       0.3561,
+       0,
+       0.9345,
+       0,
+       1,
+       0,
+       -0.9345,
+       0,
+       0.3561
+      ],
+      "Color": [
+       0.3137,
+       0.6275,
+       0.2745
+      ],
+      "Material": "Grass",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Leaves",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       7,
+       3,
+       7
+      ],
+      "CFrame": [
+       78.6888,
+       11.8358,
+       40.9368,
+       0.9794,
+       0,
+       0.2018,
+       0,
+       1,
+       0,
+       -0.2018,
+       0,
+       0.9794
+      ],
+      "Color": [
+       0.3137,
+       0.6275,
+       0.2745
+      ],
+      "Material": "Grass",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Leaves",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       4,
+       3,
+       4
+      ],
+      "CFrame": [
+       78.6888,
+       14.4358,
+       40.9368,
+       0.9253,
+       0,
+       0.3792,
+       0,
+       1,
+       0,
+       -0.3792,
+       0,
+       0.9253
+      ],
+      "Color": [
+       0.3137,
+       0.6275,
+       0.2745
+      ],
+      "Material": "Grass",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Trunk",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       2,
+       9.32,
+       2
+      ],
+      "CFrame": [
+       82.2552,
+       4.6612,
+       68.9714,
+       1.0,
+       0,
+       0.0,
+       0,
+       1,
+       0,
+       -0.0,
+       0,
+       1.0
+      ],
+      "Color": [
+       0.4314,
+       0.3137,
+       0.2157
+      ],
+      "Material": "Wood",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Leaves",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       10,
+       3,
+       10
+      ],
+      "CFrame": [
+       82.2552,
+       9.3223,
+       68.9714,
+       0.7612,
+       0,
+       0.6485,
+       0,
+       1,
+       0,
+       -0.6485,
+       0,
+       0.7612
+      ],
+      "Color": [
+       0.3137,
+       0.6275,
+       0.2745
+      ],
+      "Material": "Grass",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Leaves",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       7,
+       3,
+       7
+      ],
+      "CFrame": [
+       82.2552,
+       11.9223,
+       68.9714,
+       0.6501,
+       0,
+       0.7598,
+       0,
+       1,
+       0,
+       -0.7598,
+       0,
+       0.6501
+      ],
+      "Color": [
+       0.3137,
+       0.6275,
+       0.2745
+      ],
+      "Material": "Grass",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Leaves",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       4,
+       3,
+       4
+      ],
+      "CFrame": [
+       82.2552,
+       14.5223,
+       68.9714,
+       0.1822,
+       0,
+       0.9833,
+       0,
+       1,
+       0,
+       -0.9833,
+       0,
+       0.1822
+      ],
+      "Color": [
+       0.3137,
+       0.6275,
+       0.2745
+      ],
+      "Material": "Grass",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Rock",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       5.39,
+       4.31,
+       5.93
+      ],
+      "CFrame": [
+       89.1085,
+       1.6176,
+       90.9119,
+       0.7947,
+       0,
+       0.6071,
+       0,
+       1,
+       0,
+       -0.6071,
+       0,
+       0.7947
+      ],
+      "Color": [
+       0.4706,
+       0.5098,
+       0.4314
+      ],
+      "Material": "Slate",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Trunk",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       2,
+       21.7,
+       2
+      ],
+      "CFrame": [
+       -81.7403,
+       10.8521,
+       -284.9265,
+       1.0,
+       0,
+       0.0,
+       0,
+       1,
+       0,
+       -0.0,
+       0,
+       1.0
+      ],
+      "Color": [
+       0.4314,
+       0.3137,
+       0.2157
+      ],
+      "Material": "Wood",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Leaves",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       10,
+       3,
+       10
+      ],
+      "CFrame": [
+       -81.7403,
+       21.7041,
+       -284.9265,
+       0.972,
+       0,
+       0.2349,
+       0,
+       1,
+       0,
+       -0.2349,
+       0,
+       0.972
+      ],
+      "Color": [
+       0.1373,
+       0.4706,
+       0.2157
+      ],
+      "Material": "Grass",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Leaves",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       7,
+       3,
+       7
+      ],
+      "CFrame": [
+       -81.7403,
+       24.3041,
+       -284.9265,
+       0.9619,
+       0,
+       0.2733,
+       0,
+       1,
+       0,
+       -0.2733,
+       0,
+       0.9619
+      ],
+      "Color": [
+       0.1373,
+       0.4706,
+       0.2157
+      ],
+      "Material": "Grass",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Leaves",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       4,
+       3,
+       4
+      ],
+      "CFrame": [
+       -81.7403,
+       26.9041,
+       -284.9265,
+       0.9344,
+       0,
+       0.3563,
+       0,
+       1,
+       0,
+       -0.3563,
+       0,
+       0.9344
+      ],
+      "Color": [
+       0.1373,
+       0.4706,
+       0.2157
+      ],
+      "Material": "Grass",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Trunk",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       2,
+       19.12,
+       2
+      ],
+      "CFrame": [
+       -79.7334,
+       9.5619,
+       -266.1203,
+       1.0,
+       0,
+       0.0,
+       0,
+       1,
+       0,
+       -0.0,
+       0,
+       1.0
+      ],
+      "Color": [
+       0.4314,
+       0.3137,
+       0.2157
+      ],
+      "Material": "Wood",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Leaves",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       10,
+       3,
+       10
+      ],
+      "CFrame": [
+       -79.7334,
+       19.1239,
+       -266.1203,
+       0.916,
+       0,
+       0.4011,
+       0,
+       1,
+       0,
+       -0.4011,
+       0,
+       0.916
+      ],
+      "Color": [
+       0.1373,
+       0.4706,
+       0.2157
+      ],
+      "Material": "Grass",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Leaves",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       7,
+       3,
+       7
+      ],
+      "CFrame": [
+       -79.7334,
+       21.7239,
+       -266.1203,
+       1.0,
+       0,
+       0.0064,
+       0,
+       1,
+       0,
+       -0.0064,
+       0,
+       1.0
+      ],
+      "Color": [
+       0.1373,
+       0.4706,
+       0.2157
+      ],
+      "Material": "Grass",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Leaves",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       4,
+       3,
+       4
+      ],
+      "CFrame": [
+       -79.7334,
+       24.3239,
+       -266.1203,
+       0.7912,
+       0,
+       0.6116,
+       0,
+       1,
+       0,
+       -0.6116,
+       0,
+       0.7912
+      ],
+      "Color": [
+       0.1373,
+       0.4706,
+       0.2157
+      ],
+      "Material": "Grass",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Rock",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       8.77,
+       7.01,
+       9.64
+      ],
+      "CFrame": [
+       -81.9081,
+       2.6296,
+       -243.4693,
+       0.4672,
+       0,
+       0.8841,
+       0,
+       1,
+       0,
+       -0.8841,
+       0,
+       0.4672
+      ],
+      "Color": [
+       0.2941,
+       0.3725,
+       0.2745
+      ],
+      "Material": "Slate",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Trunk",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       2,
+       19.73,
+       2
+      ],
+      "CFrame": [
+       -84.2479,
+       9.8667,
+       -221.0593,
+       1.0,
+       0,
+       0.0,
+       0,
+       1,
+       0,
+       -0.0,
+       0,
+       1.0
+      ],
+      "Color": [
+       0.4314,
+       0.3137,
+       0.2157
+      ],
+      "Material": "Wood",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Leaves",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       10,
+       3,
+       10
+      ],
+      "CFrame": [
+       -84.2479,
+       19.7334,
+       -221.0593,
+       0.9964,
+       0,
+       0.0847,
+       0,
+       1,
+       0,
+       -0.0847,
+       0,
+       0.9964
+      ],
+      "Color": [
+       0.1373,
+       0.4706,
+       0.2157
+      ],
+      "Material": "Grass",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Leaves",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       7,
+       3,
+       7
+      ],
+      "CFrame": [
+       -84.2479,
+       22.3334,
+       -221.0593,
+       0.1572,
+       0,
+       0.9876,
+       0,
+       1,
+       0,
+       -0.9876,
+       0,
+       0.1572
+      ],
+      "Color": [
+       0.1373,
+       0.4706,
+       0.2157
+      ],
+      "Material": "Grass",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Leaves",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       4,
+       3,
+       4
+      ],
+      "CFrame": [
+       -84.2479,
+       24.9334,
+       -221.0593,
+       0.3388,
+       0,
+       0.9409,
+       0,
+       1,
+       0,
+       -0.9409,
+       0,
+       0.3388
+      ],
+      "Color": [
+       0.1373,
+       0.4706,
+       0.2157
+      ],
+      "Material": "Grass",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Trunk",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       2,
+       17.75,
+       2
+      ],
+      "CFrame": [
+       -89.9922,
+       8.8733,
+       -197.617,
+       1.0,
+       0,
+       0.0,
+       0,
+       1,
+       0,
+       -0.0,
+       0,
+       1.0
+      ],
+      "Color": [
+       0.4314,
+       0.3137,
+       0.2157
+      ],
+      "Material": "Wood",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Leaves",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       10,
+       3,
+       10
+      ],
+      "CFrame": [
+       -89.9922,
+       17.7467,
+       -197.617,
+       0.81,
+       0,
+       0.5865,
+       0,
+       1,
+       0,
+       -0.5865,
+       0,
+       0.81
+      ],
+      "Color": [
+       0.1373,
+       0.4706,
+       0.2157
+      ],
+      "Material": "Grass",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Leaves",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       7,
+       3,
+       7
+      ],
+      "CFrame": [
+       -89.9922,
+       20.3467,
+       -197.617,
+       0.9868,
+       0,
+       0.1619,
+       0,
+       1,
+       0,
+       -0.1619,
+       0,
+       0.9868
+      ],
+      "Color": [
+       0.1373,
+       0.4706,
+       0.2157
+      ],
+      "Material": "Grass",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Leaves",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       4,
+       3,
+       4
+      ],
+      "CFrame": [
+       -89.9922,
+       22.9467,
+       -197.617,
+       0.5434,
+       0,
+       0.8395,
+       0,
+       1,
+       0,
+       -0.8395,
+       0,
+       0.5434
+      ],
+      "Color": [
+       0.1373,
+       0.4706,
+       0.2157
+      ],
+      "Material": "Grass",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Rock",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       5.04,
+       4.04,
+       5.55
+      ],
+      "CFrame": [
+       -76.996,
+       1.5131,
+       -181.4612,
+       0.9677,
+       0,
+       0.2522,
+       0,
+       1,
+       0,
+       -0.2522,
+       0,
+       0.9677
+      ],
+      "Color": [
+       0.2941,
+       0.3725,
+       0.2745
+      ],
+      "Material": "Slate",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Trunk",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       2,
+       15.0,
+       2
+      ],
+      "CFrame": [
+       -81.4409,
+       7.5008,
+       -159.5794,
+       1.0,
+       0,
+       0.0,
+       0,
+       1,
+       0,
+       -0.0,
+       0,
+       1.0
+      ],
+      "Color": [
+       0.4314,
+       0.3137,
+       0.2157
+      ],
+      "Material": "Wood",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Leaves",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       10,
+       3,
+       10
+      ],
+      "CFrame": [
+       -81.4409,
+       15.0016,
+       -159.5794,
+       0.9719,
+       0,
+       0.2354,
+       0,
+       1,
+       0,
+       -0.2354,
+       0,
+       0.9719
+      ],
+      "Color": [
+       0.1373,
+       0.4706,
+       0.2157
+      ],
+      "Material": "Grass",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Leaves",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       7,
+       3,
+       7
+      ],
+      "CFrame": [
+       -81.4409,
+       17.6016,
+       -159.5794,
+       0.9873,
+       0,
+       0.1587,
+       0,
+       1,
+       0,
+       -0.1587,
+       0,
+       0.9873
+      ],
+      "Color": [
+       0.1373,
+       0.4706,
+       0.2157
+      ],
+      "Material": "Grass",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Leaves",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       4,
+       3,
+       4
+      ],
+      "CFrame": [
+       -81.4409,
+       20.2016,
+       -159.5794,
+       0.8413,
+       0,
+       0.5406,
+       0,
+       1,
+       0,
+       -0.5406,
+       0,
+       0.8413
+      ],
+      "Color": [
+       0.1373,
+       0.4706,
+       0.2157
+      ],
+      "Material": "Grass",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Trunk",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       2,
+       19.3,
+       2
+      ],
+      "CFrame": [
+       -76.408,
+       9.6492,
+       -131.0053,
+       1.0,
+       0,
+       0.0,
+       0,
+       1,
+       0,
+       -0.0,
+       0,
+       1.0
+      ],
+      "Color": [
+       0.4314,
+       0.3137,
+       0.2157
+      ],
+      "Material": "Wood",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Leaves",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       10,
+       3,
+       10
+      ],
+      "CFrame": [
+       -76.408,
+       19.2985,
+       -131.0053,
+       0.9729,
+       0,
+       0.2312,
+       0,
+       1,
+       0,
+       -0.2312,
+       0,
+       0.9729
+      ],
+      "Color": [
+       0.1373,
+       0.4706,
+       0.2157
+      ],
+      "Material": "Grass",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Leaves",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       7,
+       3,
+       7
+      ],
+      "CFrame": [
+       -76.408,
+       21.8985,
+       -131.0053,
+       0.9225,
+       0,
+       0.386,
+       0,
+       1,
+       0,
+       -0.386,
+       0,
+       0.9225
+      ],
+      "Color": [
+       0.1373,
+       0.4706,
+       0.2157
+      ],
+      "Material": "Grass",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Leaves",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       4,
+       3,
+       4
+      ],
+      "CFrame": [
+       -76.408,
+       24.4985,
+       -131.0053,
+       0.8548,
+       0,
+       0.519,
+       0,
+       1,
+       0,
+       -0.519,
+       0,
+       0.8548
+      ],
+      "Color": [
+       0.1373,
+       0.4706,
+       0.2157
+      ],
+      "Material": "Grass",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Rock",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       8.24,
+       6.6,
+       9.07
+      ],
+      "CFrame": [
+       -81.8266,
+       2.4734,
+       -115.0173,
+       0.0108,
+       0,
+       0.9999,
+       0,
+       1,
+       0,
+       -0.9999,
+       0,
+       0.0108
+      ],
+      "Color": [
+       0.2941,
+       0.3725,
+       0.2745
+      ],
+      "Material": "Slate",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Trunk",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       2,
+       15.6,
+       2
+      ],
+      "CFrame": [
+       83.4558,
+       7.8006,
+       -288.1293,
+       1.0,
+       0,
+       0.0,
+       0,
+       1,
+       0,
+       -0.0,
+       0,
+       1.0
+      ],
+      "Color": [
+       0.4314,
+       0.3137,
+       0.2157
+      ],
+      "Material": "Wood",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Leaves",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       10,
+       3,
+       10
+      ],
+      "CFrame": [
+       83.4558,
+       15.6012,
+       -288.1293,
+       0.9871,
+       0,
+       0.1598,
+       0,
+       1,
+       0,
+       -0.1598,
+       0,
+       0.9871
+      ],
+      "Color": [
+       0.1373,
+       0.4706,
+       0.2157
+      ],
+      "Material": "Grass",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Leaves",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       7,
+       3,
+       7
+      ],
+      "CFrame": [
+       83.4558,
+       18.2012,
+       -288.1293,
+       0.8586,
+       0,
+       0.5126,
+       0,
+       1,
+       0,
+       -0.5126,
+       0,
+       0.8586
+      ],
+      "Color": [
+       0.1373,
+       0.4706,
+       0.2157
+      ],
+      "Material": "Grass",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Leaves",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       4,
+       3,
+       4
+      ],
+      "CFrame": [
+       83.4558,
+       20.8012,
+       -288.1293,
+       0.9148,
+       0,
+       0.404,
+       0,
+       1,
+       0,
+       -0.404,
+       0,
+       0.9148
+      ],
+      "Color": [
+       0.1373,
+       0.4706,
+       0.2157
+      ],
+      "Material": "Grass",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Trunk",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       2,
+       15.16,
+       2
+      ],
+      "CFrame": [
+       89.2617,
+       7.5808,
+       -268.7085,
+       1.0,
+       0,
+       0.0,
+       0,
+       1,
+       0,
+       -0.0,
+       0,
+       1.0
+      ],
+      "Color": [
+       0.4314,
+       0.3137,
+       0.2157
+      ],
+      "Material": "Wood",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Leaves",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       10,
+       3,
+       10
+      ],
+      "CFrame": [
+       89.2617,
+       15.1617,
+       -268.7085,
+       0.0769,
+       0,
+       0.997,
+       0,
+       1,
+       0,
+       -0.997,
+       0,
+       0.0769
+      ],
+      "Color": [
+       0.1373,
+       0.4706,
+       0.2157
+      ],
+      "Material": "Grass",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Leaves",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       7,
+       3,
+       7
+      ],
+      "CFrame": [
+       89.2617,
+       17.7617,
+       -268.7085,
+       0.675,
+       0,
+       0.7378,
+       0,
+       1,
+       0,
+       -0.7378,
+       0,
+       0.675
+      ],
+      "Color": [
+       0.1373,
+       0.4706,
+       0.2157
+      ],
+      "Material": "Grass",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Leaves",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       4,
+       3,
+       4
+      ],
+      "CFrame": [
+       89.2617,
+       20.3617,
+       -268.7085,
+       0.9736,
+       0,
+       0.2283,
+       0,
+       1,
+       0,
+       -0.2283,
+       0,
+       0.9736
+      ],
+      "Color": [
+       0.1373,
+       0.4706,
+       0.2157
+      ],
+      "Material": "Grass",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Rock",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       6.64,
+       5.31,
+       7.3
+      ],
+      "CFrame": [
+       84.6908,
+       1.9922,
+       -247.7837,
+       0.0338,
+       0,
+       0.9994,
+       0,
+       1,
+       0,
+       -0.9994,
+       0,
+       0.0338
+      ],
+      "Color": [
+       0.2941,
+       0.3725,
+       0.2745
+      ],
+      "Material": "Slate",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Trunk",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       2,
+       16.83,
+       2
+      ],
+      "CFrame": [
+       89.8132,
+       8.4139,
+       -220.4304,
+       1.0,
+       0,
+       0.0,
+       0,
+       1,
+       0,
+       -0.0,
+       0,
+       1.0
+      ],
+      "Color": [
+       0.4314,
+       0.3137,
+       0.2157
+      ],
+      "Material": "Wood",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Leaves",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       10,
+       3,
+       10
+      ],
+      "CFrame": [
+       89.8132,
+       16.8278,
+       -220.4304,
+       0.8386,
+       0,
+       0.5447,
+       0,
+       1,
+       0,
+       -0.5447,
+       0,
+       0.8386
+      ],
+      "Color": [
+       0.1373,
+       0.4706,
+       0.2157
+      ],
+      "Material": "Grass",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Leaves",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       7,
+       3,
+       7
+      ],
+      "CFrame": [
+       89.8132,
+       19.4278,
+       -220.4304,
+       0.9658,
+       0,
+       0.2594,
+       0,
+       1,
+       0,
+       -0.2594,
+       0,
+       0.9658
+      ],
+      "Color": [
+       0.1373,
+       0.4706,
+       0.2157
+      ],
+      "Material": "Grass",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Leaves",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       4,
+       3,
+       4
+      ],
+      "CFrame": [
+       89.8132,
+       22.0278,
+       -220.4304,
+       0.3506,
+       0,
+       0.9365,
+       0,
+       1,
+       0,
+       -0.9365,
+       0,
+       0.3506
+      ],
+      "Color": [
+       0.1373,
+       0.4706,
+       0.2157
+      ],
+      "Material": "Grass",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Trunk",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       2,
+       17.31,
+       2
+      ],
+      "CFrame": [
+       84.5215,
+       8.6538,
+       -197.7676,
+       1.0,
+       0,
+       0.0,
+       0,
+       1,
+       0,
+       -0.0,
+       0,
+       1.0
+      ],
+      "Color": [
+       0.4314,
+       0.3137,
+       0.2157
+      ],
+      "Material": "Wood",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Leaves",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       10,
+       3,
+       10
+      ],
+      "CFrame": [
+       84.5215,
+       17.3077,
+       -197.7676,
+       0.9393,
+       0,
+       0.3432,
+       0,
+       1,
+       0,
+       -0.3432,
+       0,
+       0.9393
+      ],
+      "Color": [
+       0.1373,
+       0.4706,
+       0.2157
+      ],
+      "Material": "Grass",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Leaves",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       7,
+       3,
+       7
+      ],
+      "CFrame": [
+       84.5215,
+       19.9077,
+       -197.7676,
+       0.2918,
+       0,
+       0.9565,
+       0,
+       1,
+       0,
+       -0.9565,
+       0,
+       0.2918
+      ],
+      "Color": [
+       0.1373,
+       0.4706,
+       0.2157
+      ],
+      "Material": "Grass",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Leaves",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       4,
+       3,
+       4
+      ],
+      "CFrame": [
+       84.5215,
+       22.5077,
+       -197.7676,
+       0.0237,
+       0,
+       0.9997,
+       0,
+       1,
+       0,
+       -0.9997,
+       0,
+       0.0237
+      ],
+      "Color": [
+       0.1373,
+       0.4706,
+       0.2157
+      ],
+      "Material": "Grass",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Rock",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       8.09,
+       6.47,
+       8.9
+      ],
+      "CFrame": [
+       89.6421,
+       2.4275,
+       -175.5514,
+       0.3973,
+       0,
+       0.9177,
+       0,
+       1,
+       0,
+       -0.9177,
+       0,
+       0.3973
+      ],
+      "Color": [
+       0.2941,
+       0.3725,
+       0.2745
+      ],
+      "Material": "Slate",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Trunk",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       2,
+       17.49,
+       2
+      ],
+      "CFrame": [
+       79.6278,
+       8.7445,
+       -155.8589,
+       1.0,
+       0,
+       0.0,
+       0,
+       1,
+       0,
+       -0.0,
+       0,
+       1.0
+      ],
+      "Color": [
+       0.4314,
+       0.3137,
+       0.2157
+      ],
+      "Material": "Wood",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Leaves",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       10,
+       3,
+       10
+      ],
+      "CFrame": [
+       79.6278,
+       17.4889,
+       -155.8589,
+       0.999,
+       0,
+       0.0455,
+       0,
+       1,
+       0,
+       -0.0455,
+       0,
+       0.999
+      ],
+      "Color": [
+       0.1373,
+       0.4706,
+       0.2157
+      ],
+      "Material": "Grass",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Leaves",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       7,
+       3,
+       7
+      ],
+      "CFrame": [
+       79.6278,
+       20.0889,
+       -155.8589,
+       0.999,
+       0,
+       0.0439,
+       0,
+       1,
+       0,
+       -0.0439,
+       0,
+       0.999
+      ],
+      "Color": [
+       0.1373,
+       0.4706,
+       0.2157
+      ],
+      "Material": "Grass",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Leaves",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       4,
+       3,
+       4
+      ],
+      "CFrame": [
+       79.6278,
+       22.6889,
+       -155.8589,
+       0.9052,
+       0,
+       0.425,
+       0,
+       1,
+       0,
+       -0.425,
+       0,
+       0.9052
+      ],
+      "Color": [
+       0.1373,
+       0.4706,
+       0.2157
+      ],
+      "Material": "Grass",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Trunk",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       2,
+       21.7,
+       2
+      ],
+      "CFrame": [
+       80.1468,
+       10.8478,
+       -132.4598,
+       1.0,
+       0,
+       0.0,
+       0,
+       1,
+       0,
+       -0.0,
+       0,
+       1.0
+      ],
+      "Color": [
+       0.4314,
+       0.3137,
+       0.2157
+      ],
+      "Material": "Wood",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Leaves",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       10,
+       3,
+       10
+      ],
+      "CFrame": [
+       80.1468,
+       21.6956,
+       -132.4598,
+       0.7632,
+       0,
+       0.6461,
+       0,
+       1,
+       0,
+       -0.6461,
+       0,
+       0.7632
+      ],
+      "Color": [
+       0.1373,
+       0.4706,
+       0.2157
+      ],
+      "Material": "Grass",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Leaves",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       7,
+       3,
+       7
+      ],
+      "CFrame": [
+       80.1468,
+       24.2956,
+       -132.4598,
+       0.0988,
+       0,
+       0.9951,
+       0,
+       1,
+       0,
+       -0.9951,
+       0,
+       0.0988
+      ],
+      "Color": [
+       0.1373,
+       0.4706,
+       0.2157
+      ],
+      "Material": "Grass",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Leaves",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       4,
+       3,
+       4
+      ],
+      "CFrame": [
+       80.1468,
+       26.8956,
+       -132.4598,
+       0.0188,
+       0,
+       0.9998,
+       0,
+       1,
+       0,
+       -0.9998,
+       0,
+       0.0188
+      ],
+      "Color": [
+       0.1373,
+       0.4706,
+       0.2157
+      ],
+      "Material": "Grass",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Rock",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       5.1,
+       4.08,
+       5.61
+      ],
+      "CFrame": [
+       91.28,
+       1.5307,
+       -113.0829,
+       0.9372,
+       0,
+       0.3488,
+       0,
+       1,
+       0,
+       -0.3488,
+       0,
+       0.9372
+      ],
+      "Color": [
+       0.2941,
+       0.3725,
+       0.2745
+      ],
+      "Material": "Slate",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Rock",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       7.12,
+       5.7,
+       7.83
+      ],
+      "CFrame": [
+       -79.1473,
+       2.1361,
+       -490.365,
+       0.156,
+       0,
+       0.9878,
+       0,
+       1,
+       0,
+       -0.9878,
+       0,
+       0.156
+      ],
+      "Color": [
+       0.2353,
+       0.1765,
+       0.1765
+      ],
+      "Material": "Slate",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Rock",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       7.26,
+       5.81,
+       7.99
+      ],
+      "CFrame": [
+       -89.447,
+       2.1795,
+       -466.1642,
+       0.3095,
+       0,
+       0.9509,
+       0,
+       1,
+       0,
+       -0.9509,
+       0,
+       0.3095
+      ],
+      "Color": [
+       0.2353,
+       0.1765,
+       0.1765
+      ],
+      "Material": "Slate",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Rock",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       8.55,
+       6.84,
+       9.4
+      ],
+      "CFrame": [
+       -77.3565,
+       2.5647,
+       -442.7153,
+       0.3353,
+       0,
+       0.9421,
+       0,
+       1,
+       0,
+       -0.9421,
+       0,
+       0.3353
+      ],
+      "Color": [
+       0.2353,
+       0.1765,
+       0.1765
+      ],
+      "Material": "Slate",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Rock",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       4.89,
+       3.91,
+       5.38
+      ],
+      "CFrame": [
+       -88.0022,
+       1.4678,
+       -422.1757,
+       0.3252,
+       0,
+       0.9456,
+       0,
+       1,
+       0,
+       -0.9456,
+       0,
+       0.3252
+      ],
+      "Color": [
+       0.2353,
+       0.1765,
+       0.1765
+      ],
+      "Material": "Slate",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Rock",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       8.86,
+       7.09,
+       9.74
+      ],
+      "CFrame": [
+       -81.3203,
+       2.6575,
+       -397.5934,
+       0.8128,
+       0,
+       0.5825,
+       0,
+       1,
+       0,
+       -0.5825,
+       0,
+       0.8128
+      ],
+      "Color": [
+       0.2353,
+       0.1765,
+       0.1765
+      ],
+      "Material": "Slate",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Rock",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       7.62,
+       6.1,
+       8.39
+      ],
+      "CFrame": [
+       -82.4222,
+       2.2872,
+       -374.4256,
+       0.9646,
+       0,
+       0.2639,
+       0,
+       1,
+       0,
+       -0.2639,
+       0,
+       0.9646
+      ],
+      "Color": [
+       0.2353,
+       0.1765,
+       0.1765
+      ],
+      "Material": "Slate",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Rock",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       8.52,
+       6.82,
+       9.38
+      ],
+      "CFrame": [
+       -78.0326,
+       2.5573,
+       -358.7908,
+       0.2993,
+       0,
+       0.9542,
+       0,
+       1,
+       0,
+       -0.9542,
+       0,
+       0.2993
+      ],
+      "Color": [
+       0.2353,
+       0.1765,
+       0.1765
+      ],
+      "Material": "Slate",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Rock",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       8.9,
+       7.12,
+       9.79
+      ],
+      "CFrame": [
+       -78.3388,
+       2.6705,
+       -331.3879,
+       0.5127,
+       0,
+       0.8585,
+       0,
+       1,
+       0,
+       -0.8585,
+       0,
+       0.5127
+      ],
+      "Color": [
+       0.2353,
+       0.1765,
+       0.1765
+      ],
+      "Material": "Slate",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Rock",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       4.65,
+       3.72,
+       5.12
+      ],
+      "CFrame": [
+       -81.6065,
+       1.3965,
+       -311.6107,
+       0.9997,
+       0,
+       0.0224,
+       0,
+       1,
+       0,
+       -0.0224,
+       0,
+       0.9997
+      ],
+      "Color": [
+       0.2353,
+       0.1765,
+       0.1765
+      ],
+      "Material": "Slate",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Rock",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       6.63,
+       5.31,
+       7.3
+      ],
+      "CFrame": [
+       91.5342,
+       1.9899,
+       -486.8026,
+       0.1041,
+       0,
+       0.9946,
+       0,
+       1,
+       0,
+       -0.9946,
+       0,
+       0.1041
+      ],
+      "Color": [
+       0.2353,
+       0.1765,
+       0.1765
+      ],
+      "Material": "Slate",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Rock",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       8.13,
+       6.5,
+       8.94
+      ],
+      "CFrame": [
+       82.941,
+       2.4392,
+       -463.0261,
+       0.9456,
+       0,
+       0.3255,
+       0,
+       1,
+       0,
+       -0.3255,
+       0,
+       0.9456
+      ],
+      "Color": [
+       0.2353,
+       0.1765,
+       0.1765
+      ],
+      "Material": "Slate",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Rock",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       5.2,
+       4.16,
+       5.72
+      ],
+      "CFrame": [
+       80.0294,
+       1.5608,
+       -445.6563,
+       0.6049,
+       0,
+       0.7963,
+       0,
+       1,
+       0,
+       -0.7963,
+       0,
+       0.6049
+      ],
+      "Color": [
+       0.2353,
+       0.1765,
+       0.1765
+      ],
+      "Material": "Slate",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Rock",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       4.66,
+       3.72,
+       5.12
+      ],
+      "CFrame": [
+       80.1498,
+       1.3966,
+       -422.6479,
+       0.1409,
+       0,
+       0.99,
+       0,
+       1,
+       0,
+       -0.99,
+       0,
+       0.1409
+      ],
+      "Color": [
+       0.2353,
+       0.1765,
+       0.1765
+      ],
+      "Material": "Slate",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Rock",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       6.92,
+       5.53,
+       7.61
+      ],
+      "CFrame": [
+       81.6605,
+       2.075,
+       -400.3347,
+       0.1498,
+       0,
+       0.9887,
+       0,
+       1,
+       0,
+       -0.9887,
+       0,
+       0.1498
+      ],
+      "Color": [
+       0.2353,
+       0.1765,
+       0.1765
+      ],
+      "Material": "Slate",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Rock",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       6.51,
+       5.21,
+       7.16
+      ],
+      "CFrame": [
+       82.7301,
+       1.9525,
+       -374.6582,
+       0.6709,
+       0,
+       0.7416,
+       0,
+       1,
+       0,
+       -0.7416,
+       0,
+       0.6709
+      ],
+      "Color": [
+       0.2353,
+       0.1765,
+       0.1765
+      ],
+      "Material": "Slate",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Rock",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       6.2,
+       4.96,
+       6.82
+      ],
+      "CFrame": [
+       84.3761,
+       1.8602,
+       -359.8504,
+       0.9589,
+       0,
+       0.2837,
+       0,
+       1,
+       0,
+       -0.2837,
+       0,
+       0.9589
+      ],
+      "Color": [
+       0.2353,
+       0.1765,
+       0.1765
+      ],
+      "Material": "Slate",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Rock",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       4.86,
+       3.89,
+       5.35
+      ],
+      "CFrame": [
+       76.0629,
+       1.4585,
+       -331.6066,
+       0.7359,
+       0,
+       0.6771,
+       0,
+       1,
+       0,
+       -0.6771,
+       0,
+       0.7359
+      ],
+      "Color": [
+       0.2353,
+       0.1765,
+       0.1765
+      ],
+      "Material": "Slate",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Rock",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       5.63,
+       4.5,
+       6.19
+      ],
+      "CFrame": [
+       87.6031,
+       1.689,
+       -311.5482,
+       0.6864,
+       0,
+       0.7272,
+       0,
+       1,
+       0,
+       -0.7272,
+       0,
+       0.6864
+      ],
+      "Color": [
+       0.2353,
+       0.1765,
+       0.1765
+      ],
+      "Material": "Slate",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Plaza",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       90,
+       0.4,
+       50
+      ],
+      "CFrame": [
+       0,
+       0.2,
+       65,
+       1.0,
+       0,
+       0.0,
+       0,
+       1,
+       0,
+       -0.0,
+       0,
+       1.0
+      ],
+      "Color": [
+       0.8431,
+       0.7647,
+       0.5882
+      ],
+      "Material": "Sand",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Bowl",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       6,
+       2,
+       6
+      ],
+      "CFrame": [
+       0,
+       2,
+       48,
+       1.0,
+       0,
+       0.0,
+       0,
+       1,
+       0,
+       -0.0,
+       0,
+       1.0
+      ],
+      "Color": [
+       0.5882,
+       0.3529,
+       0.2353
+      ],
+      "Material": "Wood",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Meat",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       3.6,
+       1.6,
+       3.6
+      ],
+      "CFrame": [
+       0,
+       3.4,
+       48,
+       0.866,
+       0,
+       0.5,
+       0,
+       1,
+       0,
+       -0.5,
+       0,
+       0.866
+      ],
+      "Color": [
+       0.7843,
+       0.3529,
+       0.3137
+      ],
+      "Material": "SmoothPlastic",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Bowl",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       6,
+       2,
+       6
+      ],
+      "CFrame": [
+       40,
+       2,
+       -120,
+       1.0,
+       0,
+       0.0,
+       0,
+       1,
+       0,
+       -0.0,
+       0,
+       1.0
+      ],
+      "Color": [
+       0.5882,
+       0.3529,
+       0.2353
+      ],
+      "Material": "Wood",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Meat",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       3.6,
+       1.6,
+       3.6
+      ],
+      "CFrame": [
+       40,
+       3.4,
+       -120,
+       0.866,
+       0,
+       0.5,
+       0,
+       1,
+       0,
+       -0.5,
+       0,
+       0.866
+      ],
+      "Color": [
+       0.7843,
+       0.3529,
+       0.3137
+      ],
+      "Material": "SmoothPlastic",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Bowl",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       6,
+       2,
+       6
+      ],
+      "CFrame": [
+       40,
+       2,
+       -320,
+       1.0,
+       0,
+       0.0,
+       0,
+       1,
+       0,
+       -0.0,
+       0,
+       1.0
+      ],
+      "Color": [
+       0.5882,
+       0.3529,
+       0.2353
+      ],
+      "Material": "Wood",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Meat",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       3.6,
+       1.6,
+       3.6
+      ],
+      "CFrame": [
+       40,
+       3.4,
+       -320,
+       0.866,
+       0,
+       0.5,
+       0,
+       1,
+       0,
+       -0.5,
+       0,
+       0.866
+      ],
+      "Color": [
+       0.7843,
+       0.3529,
+       0.3137
+      ],
+      "Material": "SmoothPlastic",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Nest",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       7,
+       1.4,
+       7
+      ],
+      "CFrame": [
+       -30,
+       0.9,
+       72,
+       0.9397,
+       0,
+       0.342,
+       0,
+       1,
+       0,
+       -0.342,
+       0,
+       0.9397
+      ],
+      "Color": [
+       0.5098,
+       0.3725,
+       0.2353
+      ],
+      "Material": "Wood",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Egg",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       5,
+       5,
+       5
+      ],
+      "CFrame": [
+       -30,
+       3.6,
+       72,
+       1.0,
+       0,
+       0.0,
+       0,
+       1,
+       0,
+       -0.0,
+       0,
+       1.0
+      ],
+      "Color": [
+       0.7451,
+       0.902,
+       0.6667
+      ],
+      "Material": "SmoothPlastic",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth",
+      "Shape": "Ball"
+     }
+    },
+    {
+     "name": "Nest",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       7,
+       1.4,
+       7
+      ],
+      "CFrame": [
+       -38,
+       0.9,
+       72,
+       0.9397,
+       0,
+       0.342,
+       0,
+       1,
+       0,
+       -0.342,
+       0,
+       0.9397
+      ],
+      "Color": [
+       0.5098,
+       0.3725,
+       0.2353
+      ],
+      "Material": "Wood",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Egg",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       5,
+       5,
+       5
+      ],
+      "CFrame": [
+       -38,
+       3.6,
+       72,
+       1.0,
+       0,
+       0.0,
+       0,
+       1,
+       0,
+       -0.0,
+       0,
+       1.0
+      ],
+      "Color": [
+       0.6667,
+       0.7843,
+       0.9412
+      ],
+      "Material": "SmoothPlastic",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth",
+      "Shape": "Ball"
+     }
+    },
+    {
+     "name": "Nest",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       7,
+       1.4,
+       7
+      ],
+      "CFrame": [
+       30,
+       0.9,
+       72,
+       0.9397,
+       0,
+       0.342,
+       0,
+       1,
+       0,
+       -0.342,
+       0,
+       0.9397
+      ],
+      "Color": [
+       0.5098,
+       0.3725,
+       0.2353
+      ],
+      "Material": "Wood",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Egg",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       5,
+       5,
+       5
+      ],
+      "CFrame": [
+       30,
+       3.6,
+       72,
+       1.0,
+       0,
+       0.0,
+       0,
+       1,
+       0,
+       -0.0,
+       0,
+       1.0
+      ],
+      "Color": [
+       0.9804,
+       0.7451,
+       0.549
+      ],
+      "Material": "SmoothPlastic",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth",
+      "Shape": "Ball"
+     }
+    },
+    {
+     "name": "Nest",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       7,
+       1.4,
+       7
+      ],
+      "CFrame": [
+       38,
+       0.9,
+       72,
+       0.9397,
+       0,
+       0.342,
+       0,
+       1,
+       0,
+       -0.342,
+       0,
+       0.9397
+      ],
+      "Color": [
+       0.5098,
+       0.3725,
+       0.2353
+      ],
+      "Material": "Wood",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Egg",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       5,
+       5,
+       5
+      ],
+      "CFrame": [
+       38,
+       3.6,
+       72,
+       1.0,
+       0,
+       0.0,
+       0,
+       1,
+       0,
+       -0.0,
+       0,
+       1.0
+      ],
+      "Color": [
+       0.9412,
+       0.8627,
+       0.5098
+      ],
+      "Material": "SmoothPlastic",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth",
+      "Shape": "Ball"
+     }
+    },
+    {
+     "name": "Volcano",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       150,
+       12,
+       150
+      ],
+      "CFrame": [
+       0,
+       4,
+       -590,
+       1.0,
+       0,
+       0.0,
+       0,
+       1,
+       0,
+       -0.0,
+       0,
+       1.0
+      ],
+      "Color": [
+       0.2745,
+       0.1961,
+       0.1882
+      ],
+      "Material": "Basalt",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Volcano",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       136,
+       12,
+       136
+      ],
+      "CFrame": [
+       0,
+       16,
+       -590,
+       0.9925,
+       0,
+       0.1219,
+       0,
+       1,
+       0,
+       -0.1219,
+       0,
+       0.9925
+      ],
+      "Color": [
+       0.2863,
+       0.1961,
+       0.1882
+      ],
+      "Material": "Basalt",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Volcano",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       122,
+       12,
+       122
+      ],
+      "CFrame": [
+       0,
+       28,
+       -590,
+       0.9703,
+       0,
+       0.2419,
+       0,
+       1,
+       0,
+       -0.2419,
+       0,
+       0.9703
+      ],
+      "Color": [
+       0.298,
+       0.1961,
+       0.1882
+      ],
+      "Material": "Basalt",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Volcano",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       108,
+       12,
+       108
+      ],
+      "CFrame": [
+       0,
+       40,
+       -590,
+       0.9336,
+       0,
+       0.3584,
+       0,
+       1,
+       0,
+       -0.3584,
+       0,
+       0.9336
+      ],
+      "Color": [
+       0.3098,
+       0.1961,
+       0.1882
+      ],
+      "Material": "Basalt",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Volcano",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       94,
+       12,
+       94
+      ],
+      "CFrame": [
+       0,
+       52,
+       -590,
+       0.8829,
+       0,
+       0.4695,
+       0,
+       1,
+       0,
+       -0.4695,
+       0,
+       0.8829
+      ],
+      "Color": [
+       0.3216,
+       0.1961,
+       0.1882
+      ],
+      "Material": "Basalt",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Volcano",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       80,
+       12,
+       80
+      ],
+      "CFrame": [
+       0,
+       64,
+       -590,
+       0.8192,
+       0,
+       0.5736,
+       0,
+       1,
+       0,
+       -0.5736,
+       0,
+       0.8192
+      ],
+      "Color": [
+       0.3333,
+       0.1961,
+       0.1882
+      ],
+      "Material": "Basalt",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Volcano",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       66,
+       12,
+       66
+      ],
+      "CFrame": [
+       0,
+       76,
+       -590,
+       0.7431,
+       0,
+       0.6691,
+       0,
+       1,
+       0,
+       -0.6691,
+       0,
+       0.7431
+      ],
+      "Color": [
+       0.3451,
+       0.1961,
+       0.1882
+      ],
+      "Material": "Basalt",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Volcano",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       52,
+       12,
+       52
+      ],
+      "CFrame": [
+       0,
+       88,
+       -590,
+       0.6561,
+       0,
+       0.7547,
+       0,
+       1,
+       0,
+       -0.7547,
+       0,
+       0.6561
+      ],
+      "Color": [
+       0.3569,
+       0.1961,
+       0.1882
+      ],
+      "Material": "Basalt",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Volcano",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       38,
+       12,
+       38
+      ],
+      "CFrame": [
+       0,
+       100,
+       -590,
+       0.5592,
+       0,
+       0.829,
+       0,
+       1,
+       0,
+       -0.829,
+       0,
+       0.5592
+      ],
+      "Color": [
+       0.3686,
+       0.1961,
+       0.1882
+      ],
+      "Material": "Basalt",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Lava",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       30,
+       3,
+       30
+      ],
+      "CFrame": [
+       0,
+       112,
+       -590,
+       0.5592,
+       0,
+       0.829,
+       0,
+       1,
+       0,
+       -0.829,
+       0,
+       0.5592
+      ],
+      "Color": [
+       1.0,
+       0.3529,
+       0.0784
+      ],
+      "Material": "Neon",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "LavaFall",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       12,
+       104,
+       3
+      ],
+      "CFrame": [
+       0,
+       56,
+       -512,
+       1.0,
+       0,
+       0.0,
+       0,
+       1,
+       0,
+       -0.0,
+       0,
+       1.0
+      ],
+      "Color": [
+       1.0,
+       0.4314,
+       0.0784
+      ],
+      "Material": "Neon",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "LavaPool",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       8,
+       0.3,
+       50
+      ],
+      "CFrame": [
+       -68,
+       0.15,
+       -380,
+       1.0,
+       0,
+       0.0,
+       0,
+       1,
+       0,
+       -0.0,
+       0,
+       1.0
+      ],
+      "Color": [
+       1.0,
+       0.3529,
+       0.0784
+      ],
+      "Material": "Neon",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "LavaPool",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       8,
+       0.3,
+       60
+      ],
+      "CFrame": [
+       68,
+       0.15,
+       -440,
+       1.0,
+       0,
+       0.0,
+       0,
+       1,
+       0,
+       -0.0,
+       0,
+       1.0
+      ],
+      "Color": [
+       1.0,
+       0.3529,
+       0.0784
+      ],
+      "Material": "Neon",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "LavaPool",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       8,
+       0.3,
+       30
+      ],
+      "CFrame": [
+       -68,
+       0.15,
+       -460,
+       1.0,
+       0,
+       0.0,
+       0,
+       1,
+       0,
+       -0.0,
+       0,
+       1.0
+      ],
+      "Color": [
+       1.0,
+       0.3529,
+       0.0784
+      ],
+      "Material": "Neon",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    }
+   ]
+  },
+  {
+   "name": "FeedPads",
+   "className": "Folder",
+   "children": [
+    {
+     "name": "Pad1",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       14,
+       1,
+       14
+      ],
+      "CFrame": [
+       0,
+       0.5,
+       48,
+       1.0,
+       0,
+       0.0,
+       0,
+       1,
+       0,
+       -0.0,
+       0,
+       1.0
+      ],
+      "Color": [
+       1.0,
+       0.7843,
+       0.2353
+      ],
+      "Material": "Neon",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Pad2",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       14,
+       1,
+       14
+      ],
+      "CFrame": [
+       40,
+       0.5,
+       -120,
+       1.0,
+       0,
+       0.0,
+       0,
+       1,
+       0,
+       -0.0,
+       0,
+       1.0
+      ],
+      "Color": [
+       1.0,
+       0.7843,
+       0.2353
+      ],
+      "Material": "Neon",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Pad3",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       14,
+       1,
+       14
+      ],
+      "CFrame": [
+       40,
+       0.5,
+       -320,
+       1.0,
+       0,
+       0.0,
+       0,
+       1,
+       0,
+       -0.0,
+       0,
+       1.0
+      ],
+      "Color": [
+       1.0,
+       0.7843,
+       0.2353
+      ],
+      "Material": "Neon",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    }
+   ]
+  },
+  {
+   "name": "Gates",
+   "className": "Folder",
+   "children": [
+    {
+     "name": "Gate2",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       30,
+       22,
+       2
+      ],
+      "CFrame": [
+       0,
+       11,
+       -100,
+       1.0,
+       0,
+       0.0,
+       0,
+       1,
+       0,
+       -0.0,
+       0,
+       1.0
+      ],
+      "Color": [
+       0.2353,
+       0.7843,
+       0.4314
+      ],
+      "Material": "Glass",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth",
+      "Transparency": 0.4
+     }
+    },
+    {
+     "name": "Gate3",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       30,
+       22,
+       2
+      ],
+      "CFrame": [
+       0,
+       11,
+       -300,
+       1.0,
+       0,
+       0.0,
+       0,
+       1,
+       0,
+       -0.0,
+       0,
+       1.0
+      ],
+      "Color": [
+       1.0,
+       0.3922,
+       0.1569
+      ],
+      "Material": "Glass",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth",
+      "Transparency": 0.4
+     }
+    }
+   ]
+  },
+  {
+   "name": "FoodAreas",
+   "className": "Folder",
+   "children": [
+    {
+     "name": "Zone1",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       130,
+       1,
+       105
+      ],
+      "CFrame": [
+       0,
+       2,
+       -33,
+       1.0,
+       0,
+       0.0,
+       0,
+       1,
+       0,
+       -0.0,
+       0,
+       1.0
+      ],
+      "Color": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "Material": "SmoothPlastic",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth",
+      "Transparency": 1,
+      "CanCollide": false,
+      "CanTouch": false,
+      "CanQuery": false
+     }
+    },
+    {
+     "name": "Zone2",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       130,
+       1,
+       145
+      ],
+      "CFrame": [
+       0,
+       2,
+       -215,
+       1.0,
+       0,
+       0.0,
+       0,
+       1,
+       0,
+       -0.0,
+       0,
+       1.0
+      ],
+      "Color": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "Material": "SmoothPlastic",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth",
+      "Transparency": 1,
+      "CanCollide": false,
+      "CanTouch": false,
+      "CanQuery": false
+     }
+    },
+    {
+     "name": "Zone3",
+     "className": "Part",
+     "properties": {
+      "Size": [
+       130,
+       1,
+       145
+      ],
+      "CFrame": [
+       0,
+       2,
+       -415,
+       1.0,
+       0,
+       0.0,
+       0,
+       1,
+       0,
+       -0.0,
+       0,
+       1.0
+      ],
+      "Color": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "Material": "SmoothPlastic",
+      "Anchored": true,
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth",
+      "Transparency": 1,
+      "CanCollide": false,
+      "CanTouch": false,
+      "CanQuery": false
+     }
+    }
+   ]
+  }
+ ]
+}

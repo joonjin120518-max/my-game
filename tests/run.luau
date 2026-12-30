@@ -87,6 +87,10 @@ end)
 roblox.implementMethod("Instance", "GetAttributeChangedSignal", function(object, name)
 	return signal(object, "attribute_" .. name)
 end)
+roblox.implementMethod("Instance", "GetPropertyChangedSignal", function(object, name)
+	return signal(object, "property_" .. name)
+end)
+Workspace.CurrentCamera.ViewportSize = roblox.Vector2.new(800, 360) -- 휴대폰 크기
 roblox.implementMethod("Model", "ScaleTo", function() end)
 roblox.implementMethod("Model", "PivotTo", function() end)
 local closers = {}
